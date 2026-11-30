@@ -7,7 +7,7 @@ A free, independent, globally accessible technology education pilot. The site is
 
 For students, career changers, working professionals, educators, and mentors. The lab combines foundational instruction with simulations, knowledge checks, and guidance for documenting what learners can explain and demonstrate.
 
-**Status:** Educational pilot with four Computer Foundations modules. Quiz results and downloaded summaries are practice evidence, not independently verified credentials.
+**Status:** Educational pilots include four Computer Foundations modules and an original Cybersecurity Essentials companion with a synthetic visual walkthrough. Quiz results and downloaded summaries are practice evidence, not independently verified credentials.
 
 ## Start here
 
@@ -31,13 +31,19 @@ Open `index.html` in a browser, then choose **Computer Foundations**. All HTML, 
 
 `learning-paths/computer-foundations/index.html` contains four interactive modules: (1) Information & Number Systems, (2) Networking, (3) Software & Applications, (4) Troubleshooting. Each includes original instruction, workplace application, browser-only simulation, scenario, and eight knowledge-check questions with rationales (32 total).
 
+## Cybersecurity Essentials
+
+[Cybersecurity Essentials](learning-paths/cybersecurity-essentials/index.html) follows a fictional organization from provider connectivity through premises infrastructure, cloud-service dependencies, and SOC evidence review. Start with the [eight-step visual walkthrough](learning-paths/cybersecurity-essentials/walkthrough.html), then use 16 companion slides, six exercises, eight module knowledge checks, and eight walkthrough questions. Classroom alignment references Chapter 1 slide numbers without redistributing publisher content.
+
+The module supplies original documentation templates, reference patterns, and a synthetic worked assessment. It does not implement a production SOC or perform real attacks. See the [module guide](learning-paths/cybersecurity-essentials/README.md), [mapping](learning-paths/cybersecurity-essentials/slide-map.csv), and [technology references](learning-paths/cybersecurity-essentials/reference/technologies.md).
+
 ## Learner Portfolio Guide
 * [GitHub Portfolio & Skill-Validation Guide](guides/github-portfolio-guide.md) — Step-by-step instructions on setting up a GitHub repository, documenting labs, and validating technical skills.
 
 
 ## Learner privacy and safety
 
-No analytics, cookies, sign-in, external requests, accounts or server-side data collection. Quiz progress is stored in the learner's browser `localStorage`; learners can clear it from the progress page. Downloaded summaries are self-reported and not tamper-proof. Do not enter real passwords, regulated data, or confidential information. Simulations do not touch real networks or systems.
+No analytics, cookies, sign-in, external requests, accounts or server-side data collection. Computer Foundations progress uses the learner's browser `localStorage` and can be cleared from its progress page. Cybersecurity Essentials answers stay in page memory and clear on reload; the visual walkthrough stores no persistent progress. Downloaded summaries are self-reported and not tamper-proof. Do not enter real passwords, regulated data, or confidential information. Simulations do not touch real networks or systems.
 
 ## Publication & maintenance
 

@@ -1,0 +1,16 @@
+asset_id,name,layer,address_or_reference,owner_role,business_dependency,classification,synthetic
+A01,Primary carrier service,provider,192.0.2.2,network lead,Office internet; 500 Mb/s nominal,internal,true
+A02,Backup carrier service,provider,192.0.2.6,network lead,Office failover; 100 Mb/s nominal,internal,true
+A03,Customer edge firewall,premises,10.20.30.1,network lead,WAN access and interzone policy,internal,true
+A04,Access switch,premises,10.20.30.10,network lead,Wired access and VLAN transport,internal,true
+A05,Wireless access point,premises,10.20.30.20,network lead,Staff and guest Wi-Fi; separate VLANs,internal,true
+A06,Staff endpoint,endpoint,10.20.10.17,endpoint lead,Instructor access to learning portal,internal,true
+A07,Guest device,endpoint,10.20.20.25,visitor sponsor,Guest internet only,untrusted,true
+A08,Local DNS forwarder,service,10.20.40.53,operations lead,Office name resolution,internal,true
+A09,Cloud identity service,identity,id.northstar.example,identity lead,Portal authentication and conditional access,restricted,true
+A10,Learning portal,application,learn.northstar.example,service owner,Enrollment and course delivery,restricted,true
+A11,Course database,data,db.northstar.example,data owner,Accurate course and enrollment records,restricted,true
+A12,Backup repository,recovery,backup.northstar.example,operations lead,Recovery of portal data,restricted,true
+A13,SOC log store,monitoring,soc.northstar.example,SOC lead,Investigation and control verification,restricted,true
+A14,Management access gateway,identity,admin.northstar.example,identity lead,Role-restricted access to management services,restricted,true
+A15,UPS / power path,facility,ROOM-MDF-01,facilities lead,Both office WAN links share this local power path,internal,true

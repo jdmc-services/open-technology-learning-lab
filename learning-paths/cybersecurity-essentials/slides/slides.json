@@ -1,0 +1,302 @@
+[
+  {
+    "id": "C01",
+    "title": "A service worth protecting",
+    "subtitle": "Northstar must keep enrollment available while protecting accounts and course records.",
+    "bullets": [
+      "45 staff \u2022 one office \u2022 cloud learning portal",
+      "A fictional reference environment, not a deployed network",
+      "Explain a service, select controls, and investigate evidence"
+    ],
+    "source_slides": [
+      1,
+      2
+    ],
+    "exercise": "E01",
+    "kind": "hero"
+  },
+  {
+    "id": "C02",
+    "title": "Provider to premises",
+    "subtitle": "A service boundary identifies responsibilities. It does not create implicit trust.",
+    "bullets": [
+      "Primary service: 500 Mb/s; backup: 100 Mb/s",
+      "Demarcation: agreed provider/customer responsibility boundary",
+      "Both links still depend on local power and edge equipment"
+    ],
+    "source_slides": [
+      2,
+      29,
+      31
+    ],
+    "exercise": "E01",
+    "kind": "provider"
+  },
+  {
+    "id": "C03",
+    "title": "The office is a set of access zones",
+    "subtitle": "Segmentation needs enforced rules between zones.",
+    "bullets": [
+      "Staff VLAN 10 \u2022 Guest VLAN 20",
+      "Management VLAN 30 \u2022 Services VLAN 40",
+      "A VLAN label alone does not restrict routed traffic"
+    ],
+    "source_slides": [
+      7,
+      22,
+      29
+    ],
+    "exercise": "E01 / E02",
+    "kind": "network"
+  },
+  {
+    "id": "C04",
+    "title": "The application depends on a stack",
+    "subtitle": "A healthy network cannot fix a broken identity or application dependency.",
+    "bullets": [
+      "Access: carrier, firewall, switching, Wi-Fi, DNS",
+      "Service: identity, application, database, storage",
+      "Operations: logging, backup, ownership, recovery tests"
+    ],
+    "source_slides": [
+      2,
+      7,
+      22,
+      23
+    ],
+    "exercise": "E01",
+    "kind": "stack"
+  },
+  {
+    "id": "C05",
+    "title": "People turn telemetry into response",
+    "subtitle": "SOC, operations, engineering, and incident leadership have different responsibilities.",
+    "bullets": [
+      "SOC: review evidence and investigate signals",
+      "Operations and DevSecOps: maintain systems and safe changes",
+      "Incident lead: coordinate decisions and approved communications"
+    ],
+    "source_slides": [
+      3,
+      4,
+      5
+    ],
+    "exercise": "E03 / E04",
+    "kind": "roles"
+  },
+  {
+    "id": "C06",
+    "title": "A weakness is not an incident",
+    "subtitle": "Describe what has value, what can fail, and what evidence establishes harm.",
+    "bullets": [
+      "Asset: portal account and its permitted actions",
+      "Vulnerability: guest access reaches a management service",
+      "Attempt, successful action, and business impact need separate evidence"
+    ],
+    "source_slides": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "exercise": "E01 / E02",
+    "kind": "risk"
+  },
+  {
+    "id": "C07",
+    "title": "A path can cross several boundaries",
+    "subtitle": "Each permitted transition needs a business purpose and a way to verify it.",
+    "bullets": [
+      "Visitor device to guest network: expected",
+      "Guest network to management service: unnecessary",
+      "Management service to privileged change: requires separate authorization"
+    ],
+    "source_slides": [
+      10,
+      12,
+      22
+    ],
+    "exercise": "E02 / E04",
+    "kind": "path"
+  },
+  {
+    "id": "C08",
+    "title": "Category and function answer different questions",
+    "subtitle": "How is the safeguard implemented? What does it accomplish?",
+    "bullets": [
+      "Managerial: approved access policy",
+      "Operational: visitor verification and escort",
+      "Technical: access rule \u2022 Physical: cabinet lock"
+    ],
+    "source_slides": [
+      14,
+      15,
+      16,
+      19,
+      20,
+      21,
+      22
+    ],
+    "exercise": "E02",
+    "kind": "categories"
+  },
+  {
+    "id": "C09",
+    "title": "Controls can serve several functions",
+    "subtitle": "Classify the specific behavior in its context.",
+    "bullets": [
+      "Preventive: deny unnecessary access \u2022 Detective: record attempts",
+      "Corrective: remove an unsafe rule \u2022 Directive: require approval",
+      "Deterrent: warning notice \u2022 Compensating: evaluated alternate safeguard"
+    ],
+    "source_slides": [
+      15,
+      17,
+      19,
+      24,
+      25,
+      26,
+      27,
+      30,
+      31,
+      32
+    ],
+    "exercise": "E02",
+    "kind": "functions"
+  },
+  {
+    "id": "C10",
+    "title": "An exception needs an owner and an end date",
+    "subtitle": "A legacy terminal cannot yet meet the MFA requirement.",
+    "bullets": [
+      "Propose a controlled gateway and restricted access",
+      "Document the objective, remaining risk, approver, and expiry",
+      "A backup supports recovery; it does not automatically substitute for MFA"
+    ],
+    "source_slides": [
+      18,
+      21,
+      25,
+      28,
+      29
+    ],
+    "exercise": "E02",
+    "kind": "exception"
+  },
+  {
+    "id": "C11",
+    "title": "The SOC sees observations, not certainty",
+    "subtitle": "Compare account, source, device, target, and action before deciding.",
+    "bullets": [
+      "09:00\u201309:02: U-017 has three failed sign-ins",
+      "09:03: password-only success \u2022 09:04: management request denied",
+      "09:06: separate U-021 sign-in includes MFA and a managed device"
+    ],
+    "source_slides": [
+      4,
+      9,
+      23,
+      24,
+      25,
+      30
+    ],
+    "exercise": "E03",
+    "kind": "timeline"
+  },
+  {
+    "id": "C12",
+    "title": "Purple-team practice starts on paper",
+    "subtitle": "Use supplied records to test a detection idea and its limitations.",
+    "bullets": [
+      "Red role: describe the fictional attempted access path",
+      "Blue role: propose a rule and review the normal comparison",
+      "Together: revise the rule and explain what remains unproven"
+    ],
+    "source_slides": [
+      10,
+      12,
+      22,
+      24,
+      25
+    ],
+    "exercise": "E04",
+    "kind": "purple"
+  },
+  {
+    "id": "C13",
+    "title": "AI claims need evidence checks",
+    "subtitle": "An AI-style draft says: \u201cThe login proves data theft. Disable all accounts.\u201d",
+    "bullets": [
+      "Find which supplied events support the statement",
+      "Mark unsupported claims and missing evidence",
+      "Write a corrected summary with event IDs and a bounded next action"
+    ],
+    "source_slides": [
+      5,
+      13,
+      24,
+      30,
+      33
+    ],
+    "exercise": "E05",
+    "kind": "ai"
+  },
+  {
+    "id": "C14",
+    "title": "Technology follows the control objective",
+    "subtitle": "Representative examples introduce capabilities, not a purchasing ranking.",
+    "bullets": [
+      "Routing and firewall lab: OPNsense",
+      "Identity: Microsoft Entra ID \u2022 Endpoint: Defender for Endpoint",
+      "Network detection: Suricata \u2022 SIEM: Microsoft Sentinel"
+    ],
+    "source_slides": [
+      3,
+      4,
+      5,
+      18,
+      22,
+      23,
+      24
+    ],
+    "exercise": "E02 / E03",
+    "kind": "tech"
+  },
+  {
+    "id": "C15",
+    "title": "Evidence makes the work reviewable",
+    "subtitle": "Your portfolio should distinguish simulated decisions from tested system behavior.",
+    "bullets": [
+      "Annotated service diagram and asset inventory",
+      "Control decisions and an incident timeline with event IDs",
+      "A short business recommendation with limitations and AI disclosure"
+    ],
+    "source_slides": [
+      13,
+      33,
+      34
+    ],
+    "exercise": "E06",
+    "kind": "evidence"
+  },
+  {
+    "id": "C16",
+    "title": "Explain the decision without the tool names",
+    "subtitle": "A useful recommendation connects evidence to a business outcome.",
+    "bullets": [
+      "Which asset or service matters?",
+      "Which control addresses the observed weakness, and how will you verify it?",
+      "What remains uncertain, and who decides the next action?"
+    ],
+    "source_slides": [
+      33,
+      34
+    ],
+    "exercise": "E06",
+    "kind": "close"
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "q": "Two provider circuits still share the same unprotected office power. What remains?",
+    "o": [
+      "All local failures have been eliminated.",
+      "A shared failure dependency remains.",
+      "Identity controls are no longer needed."
+    ],
+    "a": 1,
+    "r": [
+      "Circuit count alone does not establish independent resilience.",
+      "Both links can lose service when their shared power path fails.",
+      "Provider redundancy does not replace authentication and authorization."
+    ]
+  },
+  {
+    "q": "Guest and management devices have different VLAN labels. What establishes access restriction?",
+    "o": [
+      "The labels themselves.",
+      "A diagram showing different colors.",
+      "Enforced rules at the relevant access boundaries."
+    ],
+    "a": 2,
+    "r": [
+      "VLANs separate broadcast domains, but routed access needs policy enforcement.",
+      "Colors communicate intent, not actual enforcement.",
+      "Review and verify permitted and denied flows at the routing/firewall or resource boundary."
+    ]
+  },
+  {
+    "q": "How should you classify a cabinet lock used to restrict entry?",
+    "o": [
+      "Physical implementation with a preventive function.",
+      "Managerial implementation with a recovery function.",
+      "A SIEM detection rule."
+    ],
+    "a": 0,
+    "r": [
+      "The mechanism restricts physical access before unauthorized entry.",
+      "A lock does not establish oversight or restore a service by itself.",
+      "A lock is distinct from event collection or detection analytics."
+    ]
+  },
+  {
+    "q": "When is an alternate safeguard compensating?",
+    "o": [
+      "Whenever it is a backup.",
+      "When evaluated as an alternative to a specified primary requirement.",
+      "Whenever it is cheaper than the primary control."
+    ],
+    "a": 1,
+    "r": [
+      "A backup normally supports recovery; substitution requires a defined context.",
+      "State the objective, evaluate protection, document approval and residual risk, and set review conditions.",
+      "Cost alone does not establish adequate protection or authority."
+    ]
+  },
+  {
+    "q": "EV04 records sign-in success; EV05 records denied management access. What can you conclude?",
+    "o": [
+      "The enrollment database was stolen.",
+      "Every network control failed.",
+      "A session succeeded in one context and a later privileged request was denied."
+    ],
+    "a": 2,
+    "r": [
+      "No supplied database-read or transfer evidence establishes theft.",
+      "EV05 instead shows enforcement of its stated role/MFA condition for that request.",
+      "This is the bounded observation supported by the two records; further investigation is needed."
+    ]
+  },
+  {
+    "q": "Which record provides the normal comparison for the teaching detection rule?",
+    "o": [
+      "EV07: successful sign-in with MFA and a managed device.",
+      "EV04: password-only success after repeated failures.",
+      "EV05: denied management access."
+    ],
+    "a": 0,
+    "r": [
+      "EV07 has no preceding matching failures in the supplied data.",
+      "EV04 is the sequence the teaching rule should flag.",
+      "EV05 is an access decision, not the baseline sign-in comparison."
+    ]
+  },
+  {
+    "q": "The supplied AI-style draft asserts data theft. What should the analyst do?",
+    "o": [
+      "Accept the confident wording.",
+      "Check each claim against event IDs and state missing evidence.",
+      "Disable all accounts because the draft recommends it."
+    ],
+    "a": 1,
+    "r": [
+      "Fluency does not establish factual support.",
+      "Separate observations from hypotheses, retain authority boundaries, and propose proportionate review.",
+      "A generated recommendation is not authorization for a disruptive action."
+    ]
+  },
+  {
+    "q": "What is the strongest portfolio submission for this pilot?",
+    "o": [
+      "A screenshot with no explanation.",
+      "A claim that the SOC was deployed in production.",
+      "An attributed assessment with evidence, rationale, verification plans, and simulation limits."
+    ],
+    "a": 2,
+    "r": [
+      "A screenshot alone does not demonstrate reasoning or verification.",
+      "The pilot supplies reference patterns and fabricated evidence, not a production deployment.",
+      "This lets a reviewer assess the learning while understanding what was and was not tested."
+    ]
+  }
+]

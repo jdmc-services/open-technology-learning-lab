@@ -1,0 +1,7 @@
+rule_id,source,destination,service,proposed_action,business_reason,review_status,synthetic
+R01,Staff VLAN10,Learning portal,HTTPS,allow,Course delivery,review,true
+R02,Guest VLAN20,Internet,HTTPS,allow,Visitor internet via approved egress,review,true
+R03,Guest VLAN20,Management VLAN30,HTTPS admin,allow,Convenient vendor access,unsafe candidate,true
+R04,Managed admin via gateway,Management VLAN30,HTTPS admin,allow,Approved role; MFA; authorized maintenance,review,true
+R05,Portal app identity,Course database,Required database service,allow,Application queries; least privilege required,review,true
+R06,Any other source,Management VLAN30,Any,deny,Default restriction,review,true
