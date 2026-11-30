@@ -27,3 +27,17 @@
 
 ## Privacy
 No central learner analytics exist. If collecting pilot feedback, use a separately approved process and request only aggregate, non-identifying feedback. Local learning summaries are self-reported, not authenticated.
+
+
+## Cybersecurity Essentials visual walkthrough
+
+Before publication, preview `learning-paths/cybersecurity-essentials/index.html` in a real browser and on a narrow/mobile viewport. These are required manual checks, not claims of completed testing.
+
+1. Follow the eight walkthrough steps. Confirm component highlights, step text, slide references, companion links, and previous/next boundaries.
+2. Check unanswered, correct, and incorrect feedback; navigate away and back; restart and verify answers clear.
+3. Open a direct walkthrough hash such as `walkthrough.html#soc` and a companion hash such as `slides/index.html#C11`.
+4. Verify readable diagrams, keyboard navigation, focus indicators, accessible labels, and announced feedback.
+5. Complete the eight-question module quiz, revise an answer, reset, and download the practice summary. Inspect the downloaded JSON.
+6. Check all six exercise instructions, synthetic CSVs, the 34-row mapping, technology references, and source links.
+7. Confirm there are no publisher slides, private instructor answers, production details, personal records, accounts, analytics, or unexpected network requests.
+8. Verify homepage navigation and existing learning paths still work. Distinguish browser/paper simulation from implementation in all reports.

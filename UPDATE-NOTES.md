@@ -7,3 +7,8 @@ Hexadecimal teaching update: expanded explanation, worked examples (1E, FF, 2A),
 - Added four guided experiments, reset, accessible status text, and an explanatory security rationale.
 - Preserved other learning modules, quizzes, navigation, and local progress key.
 - No live network scans or external service calls are performed.
+
+
+## 2026-11-30 — Cybersecurity Essentials companion
+
+Added an original synthetic Chapter 1 learning path: eight-step visual walkthrough with component highlighting and feedback, 16 companion slides, six exercises, eight module knowledge checks, synthetic inventories/events/access candidates, technology references, and complete mapping to 34 classroom slide numbers. Updated the existing Cybersecurity Essentials homepage card and README. Publisher materials and instructor solutions remain outside the public repository. Real-browser/mobile and deployment checks remain pending.

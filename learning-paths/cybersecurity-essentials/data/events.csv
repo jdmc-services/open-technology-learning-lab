@@ -1,0 +1,9 @@
+event_id,timestamp_utc,source_type,account,source_ip,device_state,target,action,outcome,auth_context,session_or_job,detail
+EV01,2026-11-16T09:00:00Z,identity,U-017,198.51.100.24,unknown,learning-portal,signin,failure,not_completed,S-017,Incorrect password
+EV02,2026-11-16T09:01:00Z,identity,U-017,198.51.100.24,unknown,learning-portal,signin,failure,not_completed,S-017,Incorrect password
+EV03,2026-11-16T09:02:00Z,identity,U-017,198.51.100.24,unknown,learning-portal,signin,failure,not_completed,S-017,Incorrect password
+EV04,2026-11-16T09:03:00Z,identity,U-017,198.51.100.24,unknown,learning-portal,signin,success,password_only,S-017,Temporary portal exception; requires review
+EV05,2026-11-16T09:04:00Z,access_gateway,U-017,198.51.100.24,unknown,management-console,resource_access,denied,password_only,S-017,Privileged role and MFA absent
+EV06,2026-11-16T09:05:00Z,endpoint,U-017,10.20.10.17,managed,staff-laptop,health_check,success,not_applicable,DEVICE-017,Endpoint protection reports healthy; does not establish user identity
+EV07,2026-11-16T09:06:00Z,identity,U-021,203.0.113.18,managed,learning-portal,signin,success,phishing_resistant,S-021,Normal comparison event
+EV08,2026-11-16T09:10:00Z,backup,SVC-BACKUP,10.20.40.12,managed,backup-repository,scheduled_backup,success,workload_identity,JOB-08,Job completion only; no restoration tested

@@ -1,0 +1,183 @@
+[
+  {
+    "id": "provider",
+    "title": "Start with the provider service",
+    "nodes": [
+      "provider",
+      "demarc"
+    ],
+    "slides": "2, 29, 31",
+    "companion": "C02",
+    "exercise": "E01",
+    "explain": "Northstar contracts a primary 500 Mb/s service and a 100 Mb/s backup. The demarcation marks an agreed service handoff and responsibility boundary. The carrier service does not manage every customer device or cloud account.",
+    "evidence": "Service records, handoff status, and circuit monitoring help distinguish provider trouble from a customer-side problem. The bandwidth figures are fictional assumptions.",
+    "task": "Trace both services to their handoff. Name one failure that could affect both after the handoff.",
+    "question": "Both circuits use the same unprotected local power path. What does the second circuit leave unresolved?",
+    "choices": [
+      "The shared power dependency.",
+      "Every identity-access requirement.",
+      "Both statements are true."
+    ],
+    "correct": 2,
+    "why": "Both are true. A second circuit does not remove a shared local power dependency, and connectivity redundancy does not replace identity controls."
+  },
+  {
+    "id": "premises",
+    "title": "Follow the premises network",
+    "nodes": [
+      "edge",
+      "lan"
+    ],
+    "slides": "7, 22, 29",
+    "companion": "C03",
+    "exercise": "E01 / E02",
+    "explain": "The customer edge controls routed access. Switching and Wi-Fi connect staff and guests, while management access has its own policy. VLAN 10 is staff, VLAN 20 is guest, VLAN 30 is management, and VLAN 40 is services.",
+    "evidence": "The asset inventory identifies the edge, switch, access point, and example subnets. The access matrix deliberately includes R03, an unsafe proposed guest-to-management rule.",
+    "task": "Find R03 in the policy candidates. Describe the permitted path a visitor needs and the administration path that should be denied.",
+    "question": "What verifies that guests cannot reach management services?",
+    "choices": [
+      "Different colors on a diagram.",
+      "A VLAN name that says Guest.",
+      "An enforced access rule with permitted and denied flow checks."
+    ],
+    "correct": 2,
+    "why": "Labels express intent. Review and test the actual network and resource-access policies at the boundaries that enforce them."
+  },
+  {
+    "id": "stack",
+    "title": "Identify service dependencies",
+    "nodes": [
+      "lan",
+      "identity",
+      "portal",
+      "database"
+    ],
+    "slides": "2, 7, 22, 23",
+    "companion": "C04",
+    "exercise": "E01",
+    "explain": "Users need more than a working circuit. DNS resolves service names; identity handles sign-in and permissions; the application calls its database. These are logical dependencies, not all serial appliances that every packet passes through.",
+    "evidence": "The inventory maps the portal, cloud identity, course database, and recovery repository to responsible roles. A remote user can reach the cloud service without traversing the office LAN.",
+    "task": "Compare an office user with a remote instructor. Name two shared cloud dependencies and one office dependency the remote instructor can bypass.",
+    "question": "The office network works, but cloud identity is unavailable. What can still fail?",
+    "choices": [
+      "Portal sign-in for office and remote users.",
+      "Only the office access switch.",
+      "Nothing, because cloud services are always available."
+    ],
+    "correct": 0,
+    "why": "Identity is a shared logical dependency. A healthy LAN does not guarantee that a cloud authentication service is available."
+  },
+  {
+    "id": "identity",
+    "title": "Verify identity and resource access",
+    "nodes": [
+      "identity",
+      "edge"
+    ],
+    "slides": "17, 18, 22, 30",
+    "companion": "C10",
+    "exercise": "E02 / E03",
+    "explain": "Authentication checks a claimed identity. Authorization controls what that identity may do. Network location alone does not establish trust. An approved management gateway requires the necessary role, MFA, and appropriate access context.",
+    "evidence": "EV04 is a password-only portal sign-in under a weak temporary exception. EV05 records a denied management request because the required role and MFA are absent. A portal login does not grant administration rights.",
+    "task": "Explain why the management request can be denied even after the portal sign-in succeeds. Identify who reviews the temporary exception and when it expires.",
+    "question": "What does EV05 demonstrate for that request?",
+    "choices": [
+      "All services are compromised.",
+      "The gateway denied access under its stated role/MFA requirement.",
+      "The account can administer all systems."
+    ],
+    "correct": 1,
+    "why": "EV05 is evidence of that specific denied action. It does not establish the status of every other control or resource."
+  },
+  {
+    "id": "data",
+    "title": "Protect the application and its data",
+    "nodes": [
+      "portal",
+      "database"
+    ],
+    "slides": "6, 7, 10, 12, 13, 28",
+    "companion": "C06",
+    "exercise": "E01 / E02",
+    "explain": "Enrollment requires available services and accurate, appropriately protected records. Restrict the application identity to required database actions. A backup supports recovery; it does not automatically prevent disclosure or replace access controls.",
+    "evidence": "EV08 reports backup-job completion only. The dataset contains no restore-test result, database-read event, or file-transfer evidence. Cryptography deployment belongs to a later module.",
+    "task": "Assign CIA priorities to the portal and database. Explain one additional test needed before claiming that a backup meets the recovery objective.",
+    "question": "What does a successful backup-job record establish?",
+    "choices": [
+      "Recovery has been fully tested.",
+      "Unauthorized disclosure cannot occur.",
+      "The recorded job completed; usable recovery needs separate verification."
+    ],
+    "correct": 2,
+    "why": "Job completion is narrower than a successful restore and does not establish that confidentiality controls are effective."
+  },
+  {
+    "id": "soc",
+    "title": "Bring selected evidence to the SOC",
+    "nodes": [
+      "identity",
+      "portal",
+      "soc"
+    ],
+    "slides": "3, 4, 5, 9, 23, 24",
+    "companion": "C11",
+    "exercise": "E03",
+    "explain": "A SOC combines selected telemetry with people, detection processes, and response authority. Identity, endpoint, access-gateway, application, and network sources answer different questions. A SIEM cannot analyze evidence that was never collected.",
+    "evidence": "EV01\u2013EV03: repeated sign-in failures. EV04: a password-only success. EV05: a denied management request. EV06: limited endpoint-health context. EV07: a normal comparison. EV08: a backup-job result.",
+    "task": "Write two observations supported by event IDs and one hypothesis that still needs evidence. Keep the guest-policy weakness separate from the account timeline.",
+    "question": "Which conclusion is supported by the supplied events?",
+    "choices": [
+      "Database theft is confirmed.",
+      "The account/session warrants investigation; theft remains unproven.",
+      "The source address identifies a real person."
+    ],
+    "correct": 1,
+    "why": "The records support investigation. They do not provide database-read/transfer evidence or reliable real-person attribution."
+  },
+  {
+    "id": "purple",
+    "title": "Reinforce with a purple-team review",
+    "nodes": [
+      "lan",
+      "identity",
+      "soc"
+    ],
+    "slides": "10, 12, 22, 24, 25",
+    "companion": "C12",
+    "exercise": "E04",
+    "explain": "Red describes the fictional attempted action; blue reviews the evidence and detection. Together they improve the reasoning. This pilot uses paper records and browser controls, with no scanning, payload execution, credential attacks, or live containment.",
+    "evidence": "A teaching heuristic flags three failures followed by success for the same account and source within five minutes. EV04 matches using EV01\u2013EV03; EV07 is the normal comparison.",
+    "task": "Identify a legitimate retry sequence that might cause a false positive and an attack that this simple rule could miss.",
+    "question": "Which scenario could this heuristic miss?",
+    "choices": [
+      "A single successful sign-in using a stolen password, with no earlier failures.",
+      "The supplied three-failure-then-success sequence.",
+      "Any sign-in with a visible timestamp."
+    ],
+    "correct": 0,
+    "why": "A rule requiring earlier failures can miss a successful unauthorized login with none. Detection coverage requires multiple signals and careful evaluation."
+  },
+  {
+    "id": "decision",
+    "title": "Explain an evidence-based decision",
+    "nodes": [
+      "soc",
+      "portal",
+      "database"
+    ],
+    "slides": "13, 33, 34",
+    "companion": "C15",
+    "exercise": "E05 / E06",
+    "explain": "Review AI-assisted claims against the original records. A recommendation should identify the service impact, supported observations, missing evidence, accountable decision-maker, and a proportionate next step. Data in logs must not become instructions for an assistant or automation.",
+    "evidence": "\u201cThe login proves data theft\u201d is unsupported by this dataset. An original report should cite event IDs, explain control rationale, identify simulation limits, and disclose any AI assistance.",
+    "task": "Write an executive recommendation of no more than 100 words. State what to review next and what remains uncertain.",
+    "question": "What should a reviewer be able to distinguish in your portfolio?",
+    "choices": [
+      "Simulated reasoning from separately verified implementation.",
+      "A confident claim from the evidence that supports it.",
+      "Both distinctions."
+    ],
+    "correct": 2,
+    "why": "Both matter. A clear report separates what was simulated from what was implemented, and claims from their supporting evidence."
+  }
+]
