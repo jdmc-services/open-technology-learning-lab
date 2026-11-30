@@ -1,12 +1,15 @@
 # Cybersecurity Essentials: Infrastructure to SOC
 
+**[Launch the demo](https://jdmc-services.github.io/open-technology-learning-lab/demo/)** · **[Open the learning module](https://jdmc-services.github.io/open-technology-learning-lab/learning-paths/cybersecurity-essentials/index.html)** · [Start the visual walkthrough](https://jdmc-services.github.io/open-technology-learning-lab/learning-paths/cybersecurity-essentials/walkthrough.html) · [Present the companion slides](https://jdmc-services.github.io/open-technology-learning-lab/learning-paths/cybersecurity-essentials/slides/index.html)
+
+
 Original educational pilot. Northstar Learning Services is a fictional 45-person training business with one office, a cloud learning portal, remote instructors, and a small shared SOC function. All records and results are fabricated for instruction.
 
 ## Start
 
-Begin with [the eight-step visual walkthrough](walkthrough.html). Each step highlights infrastructure components, explains the evidence, maps to classroom/companion slides, and provides an original question with feedback.
+Begin with [the eight-step visual walkthrough](https://jdmc-services.github.io/open-technology-learning-lab/learning-paths/cybersecurity-essentials/walkthrough.html). Each step highlights infrastructure components, explains the evidence, maps to classroom/companion slides, and provides an original question with feedback.
 
-Open [index.html](index.html) for the lesson, diagrams, six activities, and knowledge checks. Open [the companion slides](slides/index.html) to present the 16 original slides. No sign-in, external scripts, telemetry, or AI service is required. All simulations are paper/browser exercises and do not connect to real systems.
+Open [index.html](https://jdmc-services.github.io/open-technology-learning-lab/learning-paths/cybersecurity-essentials/index.html) for the lesson, diagrams, six activities, and knowledge checks. Open [the companion slides](https://jdmc-services.github.io/open-technology-learning-lab/learning-paths/cybersecurity-essentials/slides/index.html) to present the 16 original slides. No sign-in, external scripts, telemetry, or AI service is required. All simulations are paper/browser exercises and do not connect to real systems.
 
 1. Trace the service and identify assets (E01).
 2. Classify controls and correct the access matrix (E02).

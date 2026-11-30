@@ -1,5 +1,12 @@
 # Open Technology Learning Lab
 
+**[Open the Learning Lab](https://jdmc-services.github.io/open-technology-learning-lab/)**
+
+**[Launch the Cybersecurity Demo](https://jdmc-services.github.io/open-technology-learning-lab/demo/)** · [Guided walkthrough](https://jdmc-services.github.io/open-technology-learning-lab/learning-paths/cybersecurity-essentials/walkthrough.html) · [Companion slides](https://jdmc-services.github.io/open-technology-learning-lab/learning-paths/cybersecurity-essentials/slides/index.html)
+
+Choose a live experience above to explore the lessons and interactive activities. No GitHub account or software installation is required.
+
+
 A free, independent, globally accessible technology education pilot. The site is original educational material and is not sponsored or endorsed by an institution, vendor, or certification body.
 
 
@@ -11,9 +18,9 @@ For students, career changers, working professionals, educators, and mentors. Th
 
 ## Start here
 
-1. Open [the homepage source](index.html) or follow the local preview instructions below.
-2. Complete one module in [Computer Foundations](learning-paths/computer-foundations/index.html).
-3. Use the [GitHub Portfolio & Skill-Validation Guide](guides/github-portfolio-guide.md) to document your own work.
+1. Open [the live learning lab](https://jdmc-services.github.io/open-technology-learning-lab/) or [launch the guided demo](https://jdmc-services.github.io/open-technology-learning-lab/demo/).
+2. Complete one module in [Computer Foundations](https://jdmc-services.github.io/open-technology-learning-lab/learning-paths/computer-foundations/index.html).
+3. Use the [GitHub Portfolio & Skill-Validation Guide](https://jdmc-services.github.io/open-technology-learning-lab/learning-paths/cybersecurity-essentials/resources.html#portfolio) to document your own work.
 4. Educators can use the [Pilot Test Guide](PILOT-TEST-GUIDE.md) to structure feedback.
 
 ## Suggested portfolio exercise
@@ -33,12 +40,12 @@ Open `index.html` in a browser, then choose **Computer Foundations**. All HTML, 
 
 ## Cybersecurity Essentials
 
-[Cybersecurity Essentials](learning-paths/cybersecurity-essentials/index.html) follows a fictional organization from provider connectivity through premises infrastructure, cloud-service dependencies, and SOC evidence review. Start with the [eight-step visual walkthrough](learning-paths/cybersecurity-essentials/walkthrough.html), then use 16 companion slides, six exercises, eight module knowledge checks, and eight walkthrough questions. Classroom alignment references Chapter 1 slide numbers without redistributing publisher content.
+[Cybersecurity Essentials](https://jdmc-services.github.io/open-technology-learning-lab/learning-paths/cybersecurity-essentials/index.html) follows a fictional organization from provider connectivity through premises infrastructure, cloud-service dependencies, and SOC evidence review. Start with the [eight-step visual walkthrough](https://jdmc-services.github.io/open-technology-learning-lab/learning-paths/cybersecurity-essentials/walkthrough.html), then use 16 companion slides, six exercises, eight module knowledge checks, and eight walkthrough questions. Classroom alignment references Chapter 1 slide numbers without redistributing publisher content.
 
 The module supplies original documentation templates, reference patterns, and a synthetic worked assessment. It does not implement a production SOC or perform real attacks. See the [module guide](learning-paths/cybersecurity-essentials/README.md), [mapping](learning-paths/cybersecurity-essentials/slide-map.csv), and [technology references](learning-paths/cybersecurity-essentials/reference/technologies.md).
 
 ## Learner Portfolio Guide
-* [GitHub Portfolio & Skill-Validation Guide](guides/github-portfolio-guide.md) — Step-by-step instructions on setting up a GitHub repository, documenting labs, and validating technical skills.
+* [GitHub Portfolio & Skill-Validation Guide](https://jdmc-services.github.io/open-technology-learning-lab/learning-paths/cybersecurity-essentials/resources.html#portfolio) — Step-by-step instructions on setting up a GitHub repository, documenting labs, and validating technical skills.
 
 
 ## Learner privacy and safety
