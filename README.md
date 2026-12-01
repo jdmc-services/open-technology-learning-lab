@@ -4,6 +4,8 @@
 
 **[Launch the Cybersecurity Demo](https://jdmc-services.github.io/open-technology-learning-lab/demo/)** · [Guided walkthrough](https://jdmc-services.github.io/open-technology-learning-lab/learning-paths/cybersecurity-essentials/walkthrough.html) · [Companion slides](https://jdmc-services.github.io/open-technology-learning-lab/learning-paths/cybersecurity-essentials/slides/index.html)
 
+**[Explore Technology Fluency: all 30 topics](https://jdmc-services.github.io/technology-fluency-30-days/)** · [Build your GitHub portfolio](https://jdmc-services.github.io/technology-fluency-30-days/guides/portfolio.html)
+
 Choose a live experience above to explore the lessons and interactive activities. No GitHub account or software installation is required.
 
 
