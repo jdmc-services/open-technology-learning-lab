@@ -34,6 +34,10 @@ Write a report describing the concept practiced, steps taken, an observation or 
 
 Open `index.html` in a browser, then choose **Computer Foundations**. All HTML, CSS, JavaScript and SVG files are included; no build system, account, CDN or backend is required. For the most consistent behavior, run `python -m http.server 8000` in this folder and visit `http://localhost:8000/`.
 
+## Technology Fluency: complete 30-topic pathway
+
+[Open Technology Fluency](https://jdmc-services.github.io/technology-fluency-30-days/) for self-paced infrastructure, cybersecurity, operations and practical AI lessons, synthetic exercises, vendor references and GitHub portfolio guidance. The existing learning paths below remain available.
+
 ## First learning path
 
 `learning-paths/computer-foundations/index.html` contains four interactive modules: (1) Information & Number Systems, (2) Networking, (3) Software & Applications, (4) Troubleshooting. Each includes original instruction, workplace application, browser-only simulation, scenario, and eight knowledge-check questions with rationales (32 total).
