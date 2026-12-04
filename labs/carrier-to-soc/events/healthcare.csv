@@ -1,0 +1,6 @@
+event_id,time_local,source,subject,session_id,outcome,observation
+HLT-01,09:00,NID and CE telemetry,HLT-CIR-029,,primary_down,"Loss of optical signal and private BGP adjacency down on the primary circuit."
+HLT-02,09:02,SD-WAN and application probe,clinical-access,,backup_active,"DIA/IPsec backup active. Synthetic clinical HTTPS probe succeeded on retry. Voice has not yet been tested."
+HLT-03,09:04,Identity provider,clinical-demo-user-17,HLT-S-061,risk_flagged,"Risky session from 203.0.113.63. Device inventory match unavailable."
+HLT-04,09:07,DLP,clinical-demo-user-17,HLT-S-061,blocked,"Upload of an invented clinical training file to external storage was blocked in the monitored channel."
+HLT-05,09:11,Carrier ticket,HLT-CIR-029,,fault_confirmed,"Carrier confirms local-loop fault. Clinical application owner asks for an application test and clinical voice test before failback."
