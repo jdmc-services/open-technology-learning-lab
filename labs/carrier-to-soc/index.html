@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A tabletop exercise on carrier networks, service continuity, and security incident response.">
+  <title>Carrier to SOC | Open Technology Learning Lab</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="container nav">
+      <a class="brand" href="../../index.html"><span class="logo" aria-hidden="true">OT</span><span>Open Technology<br><small>Learning Lab</small></span></a>
+      <nav aria-label="Lab navigation">
+        <a href="../../index.html#paths">Learning paths</a>
+        <a href="#scenarios">Scenarios</a>
+        <a href="#exercise">Exercise</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="section container">
+      <p class="eyebrow">ENTERPRISE NETWORKING · SECURITY OPERATIONS</p>
+      <h1>🌐 Carrier to SOC Lab</h1>
+      <p class="lead">Trace the network, review synthetic evidence, and brief leadership in a 45-minute red-team and blue-team tabletop.</p>
+      <div class="actions">
+        <a class="btn primary" href="#scenarios">Choose a scenario</a>
+        <a class="btn ghost" href="https://github.com/jdmc-services/open-technology-learning-lab/blob/main/labs/carrier-to-soc/network.md">Open network diagrams</a>
+      </div>
+    </section>
+    <section id="scenarios" class="section alt">
+      <div class="container">
+        <h2>Choose a fictional environment</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Mission-Critical Financial Environment</h3>
+            <p>Verify branch transaction processing and customer-support voice during a carrier outage.</p>
+            <a class="card-link" href="events/financial.csv" download>Download financial event cards (CSV)</a>
+          </article>
+          <article class="card">
+            <h3>Mission-Critical Healthcare Environment</h3>
+            <p>Verify clinical application access and clinical voice during a carrier outage.</p>
+            <a class="card-link" href="events/healthcare.csv" download>Download healthcare event cards (CSV)</a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="exercise" class="section container">
+      <h2>Run the tabletop</h2>
+      <ol>
+        <li><strong>Brief, 5 minutes.</strong> Trace the primary and backup network paths. Assign a facilitator, red team, and blue team.</li>
+        <li><strong>Review evidence, 15 minutes.</strong> Release the synthetic event cards in order. Assign Network Operations Center and Security Operations Center leads.</li>
+        <li><strong>Propose a response, 15 minutes.</strong> Explain your diagnosis and how you would verify service continuity. Identify approval and rollback for the proposed response.</li>
+        <li><strong>Debrief, 10 minutes.</strong> Share your leadership update, then compare your decisions against the rubric.</li>
+      </ol>
+      <div class="actions">
+        <a class="btn primary" href="worksheet.md" download>Download student worksheet</a>
+        <a class="btn ghost" href="https://github.com/jdmc-services/open-technology-learning-lab/blob/main/labs/carrier-to-soc/README.md">View scoring rubric</a>
+      </div>
+      <p>All organizations and event records are fictional. Use the supplied evidence for discussion.</p>
+    </section>
+  </main>
+  <footer class="footer"><div class="container foot"><span>Open Technology Learning Lab</span><span>Built by JD McClain</span></div></footer>
+</body>
+</html>
