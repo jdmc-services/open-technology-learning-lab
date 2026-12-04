@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mission-Critical Healthcare Environment | Carrier to SOC Lab</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+  <link rel="stylesheet" href="walkthrough.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top"><div class="container nav">
+    <a class="brand" href="index.html">Carrier to SOC Lab</a>
+    <nav aria-label="Lab navigation"><a href="index.html#scenarios">All scenarios</a></nav>
+  </div></header>
+  <main id="main">
+    <section class="section container">
+      <p class="eyebrow">FICTIONAL TRAINING SCENARIO</p>
+      <h1>Mission-Critical Healthcare Environment</h1>
+      <p class="lead">Trace the connection, review the evidence, and prepare an incident response.</p>
+      <nav aria-label="Walkthrough steps" class="actions">
+        <a class="btn ghost" href="#carrier">1. Carrier</a>
+        <a class="btn ghost" href="#enterprise">2. Enterprise</a>
+        <a class="btn ghost" href="#evidence">3. Evidence</a>
+        <a class="btn ghost" href="#response">4. Response</a>
+      </nav>
+    </section>
+    <section id="carrier" class="section container"><h2>1. Follow the carrier connection</h2><figure><img class="walk-image" src="images/carrier-pops.webp" alt="Carrier data-center cutaways showing access switches, provider routers and optical equipment connected by intercity fiber." width="1672" height="941" loading="lazy"><figcaption>Concept illustration of two provider points of presence linked by an optical backbone.</figcaption></figure><ol class="route" aria-label="Connection path"><li>Customer demarc and access fiber</li><li>Carrier aggregation switch</li><li>Provider edge and core routers</li><li>DWDM optical span</li><li>Far-end router and customer handoff</li></ol><p>The primary path is a carrier MPLS Layer 3 VPN. The independent dedicated internet access path carries the backup IPsec tunnel.</p><p class="walk-prompt"><strong>Discuss</strong> Which equipment would you check first if the customer demarc reported loss of optical signal?</p><p><a class="card-link" href="#enterprise">Next step <span aria-hidden="true">→</span></a></p></section>
+    <section id="enterprise" class="section container"><h2>2. Trace the enterprise design</h2><figure><img class="walk-image" src="images/healthcare-campus.webp" alt="Fictional healthcare campus cutaway showing a basement equipment room and lobby, clinical and contact-center floors." width="1672" height="941" loading="lazy"><figcaption>Concept illustration. The floor risers terminate at the MDF core switches through patch panels. Use the diagram below for the exact path.</figcaption></figure><ol class="route" aria-label="Connection path"><li>Carrier demarc and customer edge routers</li><li>WAN firewall and MDF core switches</li><li>Fiber risers and floor IDF switches</li><li>Clinical workstations, managed iPhones and clinical SIP phones</li></ol><p>Separate clinical users, voice, guest Wi-Fi and cameras into restricted network zones. Approved users reach the protected application through a segmentation firewall. Voice endpoints register to call control. The session border controller governs the carrier SIP trunk.</p><p><strong>Services to verify:</strong> Clinical application and clinical voice.</p><p class="walk-prompt"><strong>Discuss</strong> Where would you collect evidence that guest or camera traffic is isolated from the protected application?</p><p><a class="card-link" href="#evidence">Next step <span aria-hidden="true">→</span></a></p></section>
+    <section id="evidence" class="section container"><h2>3. Open the synthetic event cards</h2><p>Open the cards in time order. Record what each card establishes and what remains unknown.</p><details><summary>09:00 · NID and CE telemetry · HLT-01</summary><p>Loss of optical signal and private BGP adjacency down on the primary circuit.</p><dl><dt>Subject</dt><dd>HLT-CIR-029</dd><dt>Session ID</dt><dd>None recorded</dd><dt>Outcome</dt><dd>primary down</dd></dl></details><details><summary>09:02 · SD-WAN and application probe · HLT-02</summary><p>DIA/IPsec backup active. Synthetic clinical HTTPS probe succeeded on retry. Voice has not yet been tested.</p><dl><dt>Subject</dt><dd>clinical-access</dd><dt>Session ID</dt><dd>None recorded</dd><dt>Outcome</dt><dd>backup active</dd></dl></details><details><summary>09:04 · Identity provider · HLT-03</summary><p>Risky session from 203.0.113.63. Device inventory match unavailable.</p><dl><dt>Subject</dt><dd>clinical-demo-user-17</dd><dt>Session ID</dt><dd>HLT-S-061</dd><dt>Outcome</dt><dd>risk flagged</dd></dl></details><details><summary>09:07 · DLP · HLT-04</summary><p>Upload of an invented clinical training file to external storage was blocked in the monitored channel.</p><dl><dt>Subject</dt><dd>clinical-demo-user-17</dd><dt>Session ID</dt><dd>HLT-S-061</dd><dt>Outcome</dt><dd>blocked</dd></dl></details><details><summary>09:11 · Carrier ticket · HLT-05</summary><p>Carrier confirms local-loop fault. Clinical application owner asks for an application test and clinical voice test before failback.</p><dl><dt>Subject</dt><dd>HLT-CIR-029</dd><dt>Session ID</dt><dd>None recorded</dd><dt>Outcome</dt><dd>fault confirmed</dd></dl></details><p class="walk-prompt"><strong>Discuss</strong> Which events can you link by evidence? What would you need to establish a shared cause?</p><p><a class="card-link" href="#response">Next step <span aria-hidden="true">→</span></a></p></section>
+    <section id="response" class="section container"><h2>4. Coordinate NOC and SOC response</h2><figure><img class="walk-image" src="images/noc-analysts.webp" alt="Network operations analysts at consoles with network maps and circuit health screens." width="1672" height="941" loading="lazy"><figcaption>Illustration of a Network Operations Center monitoring connectivity and service health.</figcaption></figure><ul><li><strong>NOC:</strong> Verify the active WAN path, coordinate the carrier ticket, and plan failback.</li><li><strong>SOC:</strong> Correlate sign-in, endpoint and DLP evidence. Propose a narrowly scoped response with approval and rollback.</li><li><strong>Service owner:</strong> Confirm a synthetic clinical application transaction and a clinical voice test with the application owner.</li></ul><p class="walk-prompt"><strong>Discuss</strong> Which service tests would you require before sending clinical traffic back to the primary carrier?</p><p><a class="btn primary" href="worksheet.md" download>Download student worksheet</a> <a class="btn ghost" href="events/healthcare.csv" download>Download event cards (CSV)</a></p></section>
+  </main>
+  <footer class="footer"><div class="container foot"><span>Open Technology Learning Lab</span><span>Built by JD McClain</span></div></footer>
+</body>
+</html>
