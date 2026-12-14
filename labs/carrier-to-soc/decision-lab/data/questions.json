@@ -1,0 +1,29 @@
+[
+  {
+    "level": "Beginner · Verify service",
+    "count": 2,
+    "ask": "What can the network operations center (NOC) report?",
+    "options": ["All services recovered.", "One application check passed on the backup.", "The primary circuit is repaired."],
+    "correct": 1,
+    "reason": "Event 02 shows a successful retry over the backup. Voice remains untested and there is no primary repair notice.",
+    "prompt": "Evidence worksheet — cite the two event IDs and identify one missing test."
+  },
+  {
+    "level": "Intermediate · Connect the evidence",
+    "count": 4,
+    "ask": "What should the security operations center (SOC) record?",
+    "options": ["The flagged session matches the blocked upload. Investigate its scope separately.", "The circuit loss caused the upload.", "The block rules out all data movement."],
+    "correct": 0,
+    "reason": "Events 03 and 04 share a session ID. The data loss prevention control covers one channel. Timing alone cannot link the circuit fault to this activity.",
+    "prompt": "Incident record — cite the session ID and describe what the SOC should verify with the identity owner."
+  },
+  {
+    "level": "Advanced · Authorize a return?",
+    "count": 5,
+    "ask": "Which recommendation best protects continuity?",
+    "options": ["Return immediately because the carrier confirmed the fault.", "Suspend all branch services until the session investigation closes.", "Maintain backup service, verify repair and both service tests, then seek approval for a controlled return."],
+    "correct": 2,
+    "reason": "Event 05 confirms a fault only. The NOC needs repair evidence, service-owner checks and a fallback plan. The SOC can investigate in parallel without an unsupported branch-wide interruption.",
+    "prompt": "Executive brief — name the business impact, required tests, decision owner and rollback trigger."
+  }
+]

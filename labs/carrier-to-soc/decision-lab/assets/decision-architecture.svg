@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 166">
+<title>Two routes to campus services</title>
+<rect width="340" height="166" rx="12" fill="#142d46"/>
+<path d="M170 32V44H85V65M170 44H255V65M85 92V112H255V92M170 112V130" stroke="#79e2cf" stroke-width="3" fill="none"/>
+<g fill="white" font-family="sans-serif" font-size="16" text-anchor="middle">
+<text x="170" y="23">Branch router</text>
+<text x="85" y="84">Private circuit</text>
+<text x="255" y="84">DIA + IPsec</text>
+<text x="170" y="150">Campus · Apps and voice</text>
+</g></svg>

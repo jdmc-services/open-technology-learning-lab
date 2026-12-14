@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carrier to SOC · Decision lab</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="app.js"></script>
+<header><a href="../index.html">← Carrier to SOC</a> / Decision lab</header>
+<main>
+<h1>Is service back?</h1>
+<p>A branch has lost its primary circuit. Read the evidence as it arrives, then brief the operations lead. Earn one point per decision. Refreshing clears your work.</p>
+<label for="scenario">Choose a fictional environment</label>
+<select id="scenario"><option value="financial">Financial services</option><option value="healthcare">Healthcare</option></select>
+<button id="start">Start exercise</button>
+<p id="status" role="status"></p>
+<div id="lab" hidden>
+<section>
+<h2>Service path</h2>
+<img src="assets/decision-architecture.svg" alt="Branch traffic reaches campus applications and voice through either a primary private circuit or an encrypted internet backup.">
+<details><summary>Trace the primary route</summary>Follow the branch router through the carrier’s private network to the campus firewall. An optical alarm at the handoff warrants a carrier check.</details>
+<details><summary>Trace the backup route</summary>Dedicated internet access (DIA) carries an encrypted IPsec tunnel. Test application and voice traffic separately because each depends on different services.</details>
+<h2>Evidence log</h2>
+<ol id="log"></ol>
+</section>
+<section>
+<h2 id="stage" tabindex="-1"></h2>
+<div id="choices"></div>
+<p id="feedback" role="status"></p>
+<label id="prompt" for="note"></label>
+<textarea id="note" maxlength="1500" rows="4" placeholder="Use fictional details only"></textarea>
+<button id="next" disabled>Continue</button>
+</section>
+</div>
+</main>
+<footer><a href="../financial.html">Financial case</a> · <a href="../healthcare.html">Healthcare case</a> · <a href="../network.md">Network notes</a> · <a href="../worksheet.md">Worksheet</a></footer>
+</html>
